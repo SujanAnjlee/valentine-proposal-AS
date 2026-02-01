@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Force the background to be white to hide any default 'lines' */
+body {
+  background-color: white; 
+  min-height: 100vh;
+}
+
+/* Connect the CSS class to the variable we made in layout.js */
+.handwriting {
+  font-family: var(--font-dancing), cursive;
+}
